@@ -1,1 +1,2 @@
 hello(master-3way merging)
+hi(master 3 way merging)
